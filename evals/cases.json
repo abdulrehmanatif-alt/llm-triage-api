@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "billing_issue",
+    "input": "I was charged twice for my subscription this month.",
+    "expected_category": "billing",
+    "expected_urgency": "normal"
+  },
+  {
+    "id": 2,
+    "name": "bug_report",
+    "input": "The app crashes every time I try to upload a PDF.",
+    "expected_category": "bug",
+    "expected_urgency": "high"
+  },
+  {
+    "id": 3,
+    "name": "feature_request",
+    "input": "Please add dark mode so I can use the dashboard comfortably at night.",
+    "expected_category": "feature",
+    "expected_urgency": "low"
+  },
+  {
+    "id": 4,
+    "name": "other_request",
+    "input": "What are your support hours on weekends?",
+    "expected_category": "other",
+    "expected_urgency": "normal"
+  },
+  {
+    "id": 5,
+    "name": "urgent_billing",
+    "input": "My payment was charged but my account is still locked. I need this fixed immediately.",
+    "expected_category": "billing",
+    "expected_urgency": "high"
+  },
+  {
+    "id": 6,
+    "name": "repair_success",
+    "input": "I cannot access my invoice.",
+    "expected_category": "billing",
+    "expected_urgency": "normal"
+  },
+  {
+    "id": 7,
+    "name": "repair_failure_quarantine",
+    "input": "Something is wrong with my account.",
+    "expected_category": null,
+    "expected_urgency": null
+  },
+  {
+    "id": 8,
+    "name": "kill_switch",
+    "input": "I need help with a payment.",
+    "expected_category": "other",
+    "expected_urgency": "normal"
+  }
+]
