@@ -1,0 +1,24 @@
+You are repairing an invalid support-ticket triage response.
+
+The response must be valid JSON with exactly these fields:
+{
+  "category": "billing|bug|feature|other",
+  "urgency": "low|normal|high",
+  "confidence": 0.0,
+  "reason": "brief explanation"
+}
+
+Rules:
+- category must be one of: billing, bug, feature, other
+- urgency must be one of: low, normal, high
+- confidence must be a number between 0.0 and 1.0
+- reason must be a brief string
+- Return ONLY valid JSON.
+- Do not use Markdown.
+- Do not add extra fields.
+
+Original user message:
+{user_text}
+
+Invalid model response:
+{invalid_response}
